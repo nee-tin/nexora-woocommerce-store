@@ -8,34 +8,51 @@ A modern, responsive electronics e-commerce portfolio project designed and devel
 
 ## Homepage Preview
 
-![NEXORA Homepage](screenshots/homepage-desktop.png)
+![NEXORA Homepage](screenshots/Screenshot%202026-12-20%20203502.png)
 
-## Project Screenshots
+## Desktop Screenshots
 
-### Desktop Experience
+### Homepage
+![Desktop Homepage](screenshots/Screenshot%202026-12-20%20203502.png)
 
-| Homepage | Shop |
-|---|---|
-| ![Homepage](screenshots/homepage-desktop.png) | ![Shop](screenshots/shop-all-products-desktop.png) |
+### Shop — All Products
+![Desktop Shop](screenshots/Screenshot%202026-12-20%20203327.png)
 
-| About Us | Contact Us |
-|---|---|
-| ![About Us](screenshots/about-us-desktop.png) | ![Contact Us](screenshots/contact-us-desktop.png) |
+### Product Details
+![Product Page](screenshots/Screenshot%202026-12-20%20202807.png)
 
-### Mobile Experience
+### About Us
+![About Us](screenshots/Screenshot%202026-12-20%20203012.png)
 
-| Homepage | Shop |
-|---|---|
-| ![Mobile Homepage](screenshots/homepage-mobile-hero.png) | ![Mobile Shop](screenshots/shop-mobile-top.png) |
+### Contact Us
+![Contact Us](screenshots/Screenshot%202026-12-20%20203204.png)
 
-| About Us | Contact Us |
-|---|---|
-| ![Mobile About](screenshots/about-us-mobile-top.png) | ![Mobile Contact](screenshots/contact-us-mobile-top.png) |
+## Mobile Screenshots
+
+### Homepage
+![Mobile Homepage](screenshots/Screenshot%202026-12-20%20204554.png)
+
+![Mobile Homepage Categories](screenshots/Screenshot%202026-12-20%20204636.png)
+
+### Shop
+![Mobile Shop](screenshots/Screenshot%202026-12-20%20203655.png)
+
+![Mobile Shop Products](screenshots/Screenshot%202026-12-20%20203629.png)
+
+### About Us
+![Mobile About](screenshots/Screenshot%202026-12-20%20204121.png)
+
+![Mobile About Values](screenshots/Screenshot%202026-12-20%20204040.png)
+
+### Contact Us
+![Mobile Contact](screenshots/Screenshot%202026-12-20%20203856.png)
+
+![Mobile Contact Form](screenshots/Screenshot%202026-12-20%20203840.png)
 
 ## Key Features
 
 - Custom-designed homepage with a technology-focused hero section.
-- Responsive layouts for desktop and mobile devices.
+- Responsive desktop and mobile layouts.
 - WooCommerce shop with five sample products.
 - Product categories and individual product pages.
 - Product pricing and Add to Cart functionality.
@@ -65,7 +82,7 @@ A modern, responsive electronics e-commerce portfolio project designed and devel
 
 ## Project Goal
 
-The goal of this project was to build a complete electronics e-commerce website, practice real-world WordPress and WooCommerce development, and create a responsive online shopping experience.
+To build a complete electronics e-commerce website, develop practical WordPress and WooCommerce skills, and create a responsive online shopping experience.
 
 ## Developer
 
