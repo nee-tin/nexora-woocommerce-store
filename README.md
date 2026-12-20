@@ -1,68 +1,74 @@
-
 # NEXORA — Electronics E-commerce Store
 
 **Technology. Simplified.**
 
-A modern electronics e-commerce store designed and developed using WordPress, Elementor and WooCommerce.
+A modern, responsive electronics e-commerce portfolio project designed and developed using WordPress, Elementor and WooCommerce.
 
-NEXORA showcases a clean shopping experience with product categories, featured products, individual product pages and responsive layouts.
+🌐 **Live Demo:** https://nexora-store.infinityfreeapp.com/
 
-[Visit Live Website](https://nexora-store.infinityfreeapp.com/)
+## Homepage Preview
 
----
+![NEXORA Homepage](screenshots/homepage-desktop.png)
 
-## Project Overview
+## Project Screenshots
 
-NEXORA is an electronics e-commerce portfolio project created to demonstrate practical WordPress website development and WooCommerce store setup.
+### Desktop Experience
 
-The website features a modern blue visual identity, organized product categories and a straightforward shopping experience.
+| Homepage | Shop |
+|---|---|
+| ![Homepage](screenshots/homepage-desktop.png) | ![Shop](screenshots/shop-all-products-desktop.png) |
+
+| About Us | Contact Us |
+|---|---|
+| ![About Us](screenshots/about-us-desktop.png) | ![Contact Us](screenshots/contact-us-desktop.png) |
+
+### Mobile Experience
+
+| Homepage | Shop |
+|---|---|
+| ![Mobile Homepage](screenshots/homepage-mobile-hero.png) | ![Mobile Shop](screenshots/shop-mobile-top.png) |
+
+| About Us | Contact Us |
+|---|---|
+| ![Mobile About](screenshots/about-us-mobile-top.png) | ![Mobile Contact](screenshots/contact-us-mobile-top.png) |
 
 ## Key Features
 
-- Custom-designed homepage
-- Responsive header and navigation
-- Electronics product categories
-- WooCommerce shop and product pages
-- Product images, descriptions and pricing
-- Add-to-cart functionality
-- About Us and Contact pages
-- SEO configuration
-- Image optimization
-- Live website deployment
+- Custom-designed homepage with a technology-focused hero section.
+- Responsive layouts for desktop and mobile devices.
+- WooCommerce shop with five sample products.
+- Product categories and individual product pages.
+- Product pricing and Add to Cart functionality.
+- About Us and Contact Us pages.
+- Custom product imagery and consistent blue visual identity.
+- Navigation, shopping cart and customer account pages.
+- SEO setup and image optimization.
+
+## Products
+
+1. NEXORA Wireless Mouse
+2. NEXORA Wireless Headphones
+3. NEXORA Wireless Earbuds
+4. NEXORA Wireless Keyboard
+5. NEXORA Smartwatch
 
 ## Technologies Used
 
-| Technology | Purpose |
-|---|---|
-| WordPress | Website platform |
-| WooCommerce | E-commerce functionality |
-| Elementor | Page design |
-| Astra | WordPress theme |
-| Yoast SEO | SEO configuration |
-| LocalWP | Local development |
-| InfinityFree | Website hosting |
+- WordPress
+- WooCommerce
+- Elementor
+- Astra Theme
+- Yoast SEO
+- HTML and CSS
+- LocalWP
+- InfinityFree Hosting
 
-## Product Collection
+## Project Goal
 
-NEXORA includes five sample products:
+The goal of this project was to build a complete electronics e-commerce website, practice real-world WordPress and WooCommerce development, and create a responsive online shopping experience.
 
-- Wireless Mouse
-- Wireless Headphones
-- Wireless Earbuds
-- Wireless Keyboard
-- Smartwatch
+## Developer
 
-## Website Screenshots
+**Designed and developed by nee-tin**
 
-*Screenshots coming soon.*
-
-## Project Details
-
-**Project:** NEXORA Electronics Store  
-**Type:** WooCommerce E-commerce Website  
-**Development:** WordPress + Elementor  
-**Purpose:** Web development portfolio project
-
----
-
-**Live Demo:** https://nexora-store.infinityfreeapp.com/
+Thank you for exploring NEXORA!
