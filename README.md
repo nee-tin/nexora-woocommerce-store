@@ -10,10 +10,7 @@ A modern, responsive electronics e-commerce portfolio project designed and devel
 
 ![NEXORA Homepage](screenshots/Screenshot%202026-12-20%20203502.png)
 
-## Desktop Screenshots
-
-### Homepage
-![Desktop Homepage](screenshots/Screenshot%202026-12-20%20203502.png)
+ 
 
 ### Shop — All Products
 ![Desktop Shop](screenshots/Screenshot%202026-12-20%20203327.png)
